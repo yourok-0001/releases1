@@ -1,0 +1,15 @@
+
+[
+  {
+    "version": "0.4.0",
+    "versionInt": 4,
+    "link": "https://releases.yourok.ru/num-ai/apks/num-ai_0.4.0.apk",
+    "desc": "- Исправление багов и улучшение стабильности приложения" 
+  },
+  {
+    "version": "0.3.0",
+    "versionInt": 3,
+    "link": "https://releases.yourok.ru/num-ai/apks/num-ai_0.3.0.apk",
+    "desc": "- Исправление багов и улучшение стабильности приложения" 
+  }
+]
